@@ -60,6 +60,8 @@ This is done via the following core design philosophies:
 - Confused Digimon will now blindly attack anyone, friend or foe
 - Attached Status effect inflicting powers have a 25% chance to wear off instead of 33%
 - Attached Elemental powers have a 15% chance to wear off instead of 33%
+- Fixed the "Dead Interrupt" bug that would allow defeated Digimon to still use their Interrupt from the grave
+- Cleaned, rewrote and implemented many popup messages to communicate effects to the player even better
 
 
 ### Soundtrack
