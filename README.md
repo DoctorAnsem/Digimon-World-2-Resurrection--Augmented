@@ -62,6 +62,7 @@ This is done via the following core design philosophies:
 - Attached Elemental powers have a 15% chance to wear off instead of 33%
 - Fixed the "Dead Interrupt" bug that would allow defeated Digimon to still use their Interrupt from the grave
 - Cleaned, rewrote and implemented many popup messages to communicate effects to the player even better
+- Implemented experimental file system that should considerably cut down on load times on all platforms
 
 
 ### Soundtrack
