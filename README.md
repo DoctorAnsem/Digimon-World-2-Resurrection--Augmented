@@ -58,11 +58,18 @@ This is done via the following core design philosophies:
 - Several skills causing Demotivation were hard coded to always fail against bosses. This oppression has been removed
 - Venom Infusion's original function has been restored and its game crashing bug has been fully resolved
 - Confused Digimon will now blindly attack anyone, friend or foe
+- Attached Elemental powers and Status effects will now be protected to at least apply for a single turn
 - Attached Status effect inflicting powers have a 25% chance to wear off instead of 33%
-- Attached Elemental powers have a 15% chance to wear off instead of 33%
+- Attached Elemental powers have a 20% chance to wear off instead of 33%
 - Fixed the "Dead Interrupt" bug that would allow defeated Digimon to still use their Interrupt from the grave
 - Cleaned, rewrote and implemented many popup messages to communicate effects to the player even better
 - Implemented experimental file system that should considerably cut down on load times on all platforms
+- Implemented experimental restructure of the Interrupt system:
+	- Player can no longer predict the outcome of an enemy attack by abusing Interrupt display (target will still be shown)
+	- Interrupts will no longer re-roll status events that were already determined during the initial attack
+	- Interrupts are now susceptible to status effects the same as everything else
+	- Interrupts will no longer skip the possibility of a status wearing off
+- The player Digi-Line "leader" (B1) will now always stand in the center position in battle
 
 
 ### Soundtrack
