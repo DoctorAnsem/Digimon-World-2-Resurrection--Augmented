@@ -82,7 +82,7 @@ This is done via the following core design philosophies:
 - Rearranged encounters on File Island to be much more fitting to their locales
 - Fixed some silly wild movements from vanilla game (sticking to inappropriate specialty tiles, mainly)
 - Trap reveal chances per sensor level have been boosted so that 95% instead of 80% of the traps matching current sensor level will be revealed
-- Return Bugs have a much higher probability to exit the Digi-beetle each step
+- Return Bugs will now always exit the Digi-Beetle after dumping one Digimon
 - BIT Bugs are slightly more impactful in how much they eat per step
 - Energy Bugs are more impactful in their energy consumption at higher levels
 - Slightly better loot on special floors and endgame dungeons
@@ -124,4 +124,5 @@ This project and its components are provided as-is and not to be picked apart an
 
 AI Usage:
 This project was indirectly assisted by LLMs for auxiliary tasks such as proofreading, retranslation, code review, and decompilation. 
-Not a single part of Resurrection: Augmented was generated, slopped up, or directly modified by AI. At time of release, it stands as likely the last ever mod of Digimon World 2 that was handcrafted.
+No part of Resurrection: Augmented was generated, slopped up, or directly modified by AI. The experimental fixes to the Interrupt system teeter on the edge of this statement, but we have carefully examined and tested its functions and adjusted them as needed.
+At time of release, Resurrection: Augmented stands as likely the last ever mod of Digimon World 2 that was handcrafted.
